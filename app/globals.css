@@ -117,7 +117,7 @@
   background:
     radial-gradient(ellipse at 50% 42%, rgb(0 70 182 / 0.2), transparent 42%),
     var(--background);
-  animation: site-preloader-fallback 2.2s ease forwards;
+  animation: site-preloader-fallback 4.7s ease forwards;
 }
 .site-preloader--leaving {
   visibility: hidden;

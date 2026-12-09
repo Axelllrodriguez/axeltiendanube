@@ -1,4 +1,5 @@
-export type Testimonial = {
+type TextTestimonial = {
+  type: 'text'
   /** true mientras sea un ejemplo. Al cargar una reseña real, poné false. */
   placeholder: boolean
   name: string
@@ -11,8 +12,17 @@ export type Testimonial = {
   screenshot?: string
 }
 
+type VideoTestimonial = {
+  type: 'video'
+  videoId: string
+  name: string
+}
+
+export type Testimonial = TextTestimonial | VideoTestimonial
+
 export const testimonials: Testimonial[] = [
   {
+    type: 'text',
     placeholder: true,
     name: 'Nombre del cliente',
     business: 'Nombre del negocio',
@@ -21,6 +31,12 @@ export const testimonials: Testimonial[] = [
       'Espacio reservado para una reseña real. Acá va la opinión textual de un cliente que contrató la creación de su tienda.',
   },
   {
+    type: 'video',
+    videoId: '1254059710',
+    name: 'XERUH',
+  },
+  {
+    type: 'text',
     placeholder: true,
     name: 'Nombre del cliente',
     business: 'Nombre del negocio',
@@ -29,6 +45,12 @@ export const testimonials: Testimonial[] = [
       'Espacio reservado para una reseña real. Podés acompañarla con la captura de la conversación o de la reseña original.',
   },
   {
+    type: 'video',
+    videoId: '1254059541',
+    name: 'NicoLibros CBA',
+  },
+  {
+    type: 'text',
     placeholder: true,
     name: 'Nombre del cliente',
     business: 'Nombre del negocio',

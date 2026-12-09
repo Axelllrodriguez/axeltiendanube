@@ -14,8 +14,8 @@ export function SitePreloader() {
       return
     }
 
-    const leaveTimer = window.setTimeout(() => setLeaving(true), 1700)
-    const removeTimer = window.setTimeout(() => setVisible(false), 2200)
+    const leaveTimer = window.setTimeout(() => setLeaving(true), 4200)
+    const removeTimer = window.setTimeout(() => setVisible(false), 4700)
 
     return () => {
       window.clearTimeout(leaveTimer)
